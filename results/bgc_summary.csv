@@ -1,0 +1,9 @@
+strain,record_id,products,start,end,length
+S_gordonii_CH1,NC_009785.1,T3PKS,241255,282434,41179
+S_gordonii_CH1,NC_009785.1,terpene-precursor,727597,748473,20876
+S_gordonii_CH1,NC_009785.1,RiPP-like,2154131,2166285,12154
+S_salivarius_K12,NZ_ALIF01000007.1,"lanthipeptide-class-ii, transAT-PKS, NRPS",164554,78782,-85772
+S_salivarius_K12,NZ_ALIF01000001.1,RiPP-like,280308,292405,12097
+S_salivarius_K12,NZ_ALIF01000001.1,T3PKS,568533,609700,41167
+S_salivarius_K12,NZ_ALIF01000001.1,terpene-precursor,888402,909275,20873
+S_salivarius_K12,NZ_ALIF01000006.1,RiPP-like,296266,315058,18792
