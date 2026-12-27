@@ -1,3 +1,5 @@
+Python debugging, and workflow guidance were supported by Gemini (Google). Genome selection, antiSMASH execution, data parsing, and biological interpretation were carried out by the author
+
 \# Oral \*Streptococcus\* Antimicrobial BGC Comparison
 
 
